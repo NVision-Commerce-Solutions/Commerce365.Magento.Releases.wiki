@@ -1,4 +1,4 @@
-# Codeunit 11260726 "NC365 Staging Order Events"
+## Codeunit 11260726 "NC365 Staging Order Events"
 
 `OnBeforeCreateSalesDocument(var StagingOrderHeader: Record "NC365 Staging Order Header"; var Handled: Boolean)`
 
